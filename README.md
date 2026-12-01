@@ -1,12 +1,29 @@
-&lt;div align="center"&gt;
+### 🙋 About me
 
-&lt;p&gt;&lt;sub&gt;WOW PROFILE · SREEVEDSR · LIVE&lt;/sub&gt;&lt;/p&gt;
+- 🔭 Working on **<project>**
+- 🌱 Learning **<skill>**
+- 💬 Ask me about **<topic>**
 
-&lt;picture&gt;
-  &lt;source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=sreevedsr&amp;theme=aurora&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98541491%3Fu%3D2694b8a1662fd149d8eb31a471fd8d35a9db3bd6%26v%3D4&amp;variant=living-identity&amp;label=sreevedsr&amp;v=wow-living-identity-1&amp;mode=light" /&gt;
-  &lt;img src="https://www.gitskins.com/api/section/hero?username=sreevedsr&amp;theme=aurora&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98541491%3Fu%3D2694b8a1662fd149d8eb31a471fd8d35a9db3bd6%26v%3D4&amp;variant=living-identity&amp;label=sreevedsr&amp;v=wow-living-identity-1&amp;mode=dark" width="100%" alt="sreevedsr animated Living Identity portrait and ASCII name" /&gt;
-&lt;/picture&gt;
-&lt;p&gt;&lt;strong&gt;Frontend or full-stack engineer&lt;/strong&gt; · the public internet&lt;/p&gt;
-&lt;p&gt;Building useful things and sharing the work in public.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.com/sreevedsr"&gt;GitHub&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;
+### 🛠️ Tech stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sreevedsr&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreevedsr&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+### 📌 Featured projects
+
+| Project | Description |
+|---------|-------------|
+| [<repo>](https://github.com/sreevedsr/<repo>) | <one line> |
+
+### 📫 Reach me
+
+[![GitHub](https://img.shields.io/badge/GitHub-sreevedsr-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sreevedsr)
