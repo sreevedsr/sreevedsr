@@ -51,4 +51,4 @@ Building useful things and learning in public.
 
 <a href="https://github.com/sreevedsr">GitHub</a>
 
-<p align="center"><sub>sreevedsr · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sreevedsr">GitSkins</a></sub></p>
+<p align="center"><sub>sreevedsr </sub></p>
